@@ -1,116 +1,235 @@
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.Development.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\appsettings.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\global.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.exe
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.deps.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.runtimeconfig.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\ref\SportsStore.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\SportsStore.pdb
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.AssemblyReference.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.GeneratedMSBuildEditorConfig.editorconfig
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfoInputs.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.AssemblyInfo.cs
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.CoreCompileInputs.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.MvcApplicationPartsAssemblyInfo.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cs
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.build.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\staticwebassets.development.json
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\scopedcss\bundle\SportsStore.styles.css
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\ref\SportsStore.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.pdb
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.genruntimeconfig.cache
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Humanizer.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.Identity.Client.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Drawing.Common.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Runtime.Caching.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Security.Permissions.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\System.Windows.Extensions.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
-E:\Code\C#\Web nâng cao\Th\raw-asp\SportsSln\SportsStore\obj\Debug\net6.0\SportsStore.csproj.CopyComplete
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.AssemblyReference.cache
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.GeneratedMSBuildEditorConfig.editorconfig
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.AssemblyInfoInputs.cache
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.AssemblyInfo.cs
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.CoreCompileInputs.cache
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.MvcApplicationPartsAssemblyInfo.cache
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cache
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cs
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\appsettings.Development.json
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\appsettings.json
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\global.json
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.exe
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.deps.json
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.runtimeconfig.json
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\ref\SportsStore.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.pdb
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Humanizer.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Identity.Client.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Drawing.Common.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Runtime.Caching.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Security.Permissions.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\System.Windows.Extensions.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
-D:\Code\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\staticwebassets.build.json
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\staticwebassets.development.json
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\scopedcss\bundle\SportsStore.styles.css
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.CopyComplete
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.dll
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\ref\SportsStore.dll
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.pdb
-D:\Code\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.genruntimeconfig.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/appsettings.Development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/appsettings.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/global.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/SportsStore
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/SportsStore.deps.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/SportsStore.runtimeconfig.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.csproj.AssemblyReference.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfoInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CoreCompileInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.MvcApplicationPartsAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/staticwebassets.build.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/staticwebassets.development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/scopedcss/bundle/SportsStore.styles.css
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/refint/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.genruntimeconfig.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/ref/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Humanizer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.Identity.Client.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Logging.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Tokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Configuration.ConfigurationManager.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Security.Permissions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CopyComplete
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/Chapter7/SportsSln/SportsStore/bin/Debug/net6.0/libman.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/appsettings.Development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/appsettings.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/global.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/libman.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/SportsStore
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/SportsStore.deps.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/SportsStore.runtimeconfig.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Humanizer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.Identity.Client.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Logging.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Tokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Configuration.ConfigurationManager.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Security.Permissions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.csproj.AssemblyReference.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfoInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CoreCompileInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.MvcApplicationPartsAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/staticwebassets.build.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/staticwebassets.development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/scopedcss/bundle/SportsStore.styles.css
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CopyComplete
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/refint/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/SportsStore.genruntimeconfig.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 2/SportsStore/obj/Debug/net6.0/ref/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/appsettings.Development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/appsettings.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/global.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/libman.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/SportsStore
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/SportsStore.deps.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/SportsStore.runtimeconfig.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Humanizer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.Identity.Client.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Logging.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.IdentityModel.Tokens.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Configuration.ConfigurationManager.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Security.Permissions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.1/Microsoft.Data.SqlClient.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/Microsoft.Win32.SystemEvents.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/unix/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Drawing.Common.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Runtime.Caching.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netstandard2.0/System.Security.Cryptography.ProtectedData.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/bin/Debug/net6.0/runtimes/win/lib/netcoreapp3.0/System.Windows.Extensions.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.csproj.AssemblyReference.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfoInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.AssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CoreCompileInputs.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.MvcApplicationPartsAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.RazorAssemblyInfo.cs
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/staticwebassets.build.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/staticwebassets.development.json
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/scopedcss/bundle/SportsStore.styles.css
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.csproj.CopyComplete
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/refint/SportsStore.dll
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.pdb
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/SportsStore.genruntimeconfig.cache
+/Users/minhluongvan/Projects/Dotnet/ASP-NET-CORE6/LTWeb NC/Bai 3/SportsStore/obj/Debug/net6.0/ref/SportsStore.dll
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.AssemblyReference.cache
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.AssemblyInfoInputs.cache
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.AssemblyInfo.cs
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.CoreCompileInputs.cache
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cache
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.RazorAssemblyInfo.cs
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.dll
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\ref\SportsStore.dll
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.pdb
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\appsettings.json
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\global.json
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.exe
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.deps.json
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.runtimeconfig.json
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\ref\SportsStore.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\SportsStore.pdb
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Humanizer.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Drawing.Common.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Runtime.Caching.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Security.Permissions.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\System.Windows.Extensions.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\webnangcaothuchanh\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\scopedcss\bundle\SportsStore.styles.css
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.csproj.CopyComplete
+C:\Users\USER\webnangcaothuchanh\obj\Debug\net6.0\SportsStore.genruntimeconfig.cache
